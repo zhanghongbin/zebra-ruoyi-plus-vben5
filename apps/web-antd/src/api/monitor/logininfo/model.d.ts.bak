@@ -1,0 +1,10 @@
+export interface LoginLog {
+  id: string;
+  businessType: number;
+  nickName: string;
+  status: number;
+  operIp: string;
+  moduleName: string;
+  createTime: string;
+  title: string;
+}
