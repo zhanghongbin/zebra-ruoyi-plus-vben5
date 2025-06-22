@@ -6,7 +6,7 @@ export interface OssConfig {
   bucketName: string;
   endpoint: string;
   domain: string;
-  status: string;
+  status: number;
   ext1: string;
   remark: string;
   accessPolicy: string;

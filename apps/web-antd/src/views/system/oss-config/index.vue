@@ -129,6 +129,8 @@ const { hasAccessByCodes } = useAccess();
       <template #status="{ row }">
         <TableSwitch
           v-model:value="row.status"
+          :checked-value="0"
+          :un-checked-value="1"
           :api="() => ossConfigChangeStatus(row)"
           :disabled="!hasAccessByCodes(['storage:ossConfig:update'])"
           @reload="tableApi.query()"

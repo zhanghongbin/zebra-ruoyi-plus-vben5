@@ -5,7 +5,6 @@ import { DictEnum } from '@vben/constants';
 
 import { Tag } from 'ant-design-vue';
 
-import { z } from '#/adapter/form';
 import { getDictOptions } from '#/utils/dict';
 
 const accessPolicyOptions = [
@@ -50,7 +49,7 @@ export const columns: VxeGridProps['columns'] = [
     title: '桶名称',
     field: 'bucketName',
   },
- 
+
   {
     title: '权限桶类型',
     field: 'accessPolicy',
