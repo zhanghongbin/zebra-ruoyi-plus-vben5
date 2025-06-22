@@ -1,13 +1,9 @@
 import type { FormSchemaGetter } from '#/adapter/form';
 import type { VxeGridProps } from '#/adapter/vxe-table';
 
-
-import dayjs from 'dayjs';
-
 import { z } from '#/adapter/form';
 
 export const querySchema: FormSchemaGetter = () => [
- 
   {
     component: 'Input',
     fieldName: 'companyName',
@@ -156,5 +152,4 @@ export const drawerSchema: FormSchemaGetter = () => [
     fieldName: 'menuIds',
     label: '关联菜单',
   },
-  
 ];
